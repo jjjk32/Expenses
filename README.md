@@ -24,3 +24,11 @@
 - بازیابی پشتیبان، داده‌های فایل را به داده‌های فعلی اضافه یا بر اساس شناسه جایگزین می‌کند؛ پیش از بازیابی، یک پشتیبان تازه بگیرید.
 - اعلان‌های زمان‌بندی‌شده در وب‌اپ iOS تضمین‌شده نیستند.
 - همگام‌سازی بین چند دستگاه وجود ندارد.
+
+
+## Version 3 additions
+- Income entries and monthly income/net totals.
+- Six-month income-versus-expense chart and category spending chart.
+- Separate حساب و کتاب project accounts with optional budgets and their own expense records.
+- Existing IndexedDB data is retained; the database is upgraded in place.
+- Version 3 backup includes incomes, projects, and project expenses.
