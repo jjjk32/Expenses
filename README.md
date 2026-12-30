@@ -32,3 +32,11 @@
 - Separate حساب و کتاب project accounts with optional budgets and their own expense records.
 - Existing IndexedDB data is retained; the database is upgraded in place.
 - Version 3 backup includes incomes, projects, and project expenses.
+
+
+## Version 3.1
+- Added separate savings goals with deposits, withdrawals, progress, and transaction history.
+- Moved the monthly budget to its own page without changing the existing localStorage budget key.
+- Added custom date/time selection for expenses, income, and project expenses.
+- Added 30-day and selectable-month charts, full CSV export, and a print-ready Persian financial report (Save as PDF in the print dialog).
+- IndexedDB schema version 3 adds savings stores in-place; existing stores and records are retained.
