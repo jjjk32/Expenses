@@ -12,3 +12,5 @@ nav{scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media print{body{background:#fff;padding:0}nav,#fab,#toast,dialog{display:none!important}main,header{max-width:none;padding-left:0;padding-right:0}.page{display:block!important;break-inside:avoid}.panel,.item,.stats article{box-shadow:none}}
+
+.category-control{display:flex;gap:8px;align-items:center}.category-control select{flex:1;min-width:0}.category-control button{flex:0 0 42px;min-height:42px}.project-row .item-end{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.project-row .item-end span,.project-row .item-end b{font-size:11px;color:var(--muted)}
